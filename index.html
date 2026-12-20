@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>王嘉铭 · 个人主页与开源作品集</title>
+  <style>
+    :root{--ink:#172c2b;--muted:#536765;--paper:#f6f3ec;--card:#fffdf8;--brand:#173f3d;--accent:#e56f51;--line:#dedbd1}
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(circle at 90% 0,#f4ddd5,transparent 28rem),var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75}
+    .wrap{max-width:960px;margin:0 auto;padding:32px 20px 64px}
+    .hero{padding:52px 44px;border-radius:28px;color:#fff;background:radial-gradient(circle at 92% 10%,rgba(229,111,81,.48),transparent 18rem),linear-gradient(145deg,#133a38,#25645f);box-shadow:0 20px 55px rgba(24,52,50,.15)}
+    .eyebrow{font-size:11px;font-weight:800;letter-spacing:.16em;color:#f2a790;text-transform:uppercase}
+    h1{font-family:"Songti SC",serif;font-size:clamp(30px,5vw,48px);line-height:1.15;margin:14px 0 12px}
+    .hero p{margin:0;max-width:680px;color:rgba(255,255,255,.84);font-size:16px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+    .tags span{padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);font-size:12px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+    .card{padding:26px 28px;border-radius:22px;border:1px solid var(--line);background:rgba(255,253,248,.94);box-shadow:0 8px 24px rgba(32,51,49,.06);display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+    .card h2{margin:6px 0 8px;font-size:20px;color:var(--brand)}
+    .card p{margin:0;color:var(--muted);font-size:14.5px}
+    .card .eyebrow{color:var(--accent)}
+    .links{display:flex;flex-wrap:wrap;gap:10px}
+    .btn{display:inline-block;padding:9px 14px;border-radius:10px;text-decoration:none;font-size:13px;font-weight:700;background:var(--brand);color:#fff}
+    .btn.alt{background:transparent;color:var(--brand);border:1px solid var(--brand)}
+    footer{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted)}
+    footer a{color:var(--brand);text-decoration:none}
+    @media(max-width:720px){.hero{padding:32px 24px}.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">OPEN SOURCE PORTFOLIO · 上海杉达学院</div>
+      <h1>王嘉铭（WforovZ888）</h1>
+      <p>计算与智能技术学院本科生（学号 f25011136）。专注 Web 应用开发、开源合规实践与 AI 智能体协作工作流设计，持续在 GitHub 与 CSDN 记录工程复盘。</p>
+      <div class="tags">
+        <span>HTML / CSS / JavaScript</span>
+        <span>Python / FastAPI</span>
+        <span>AI Agent &amp; RAG</span>
+        <span>Open Source Compliance</span>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="代表作品">
+      <article class="card">
+        <div>
+          <div class="eyebrow">FEATURED PROJECT</div>
+          <h2>商审台 · 商品上架与资料审核智能体</h2>
+          <p>《开源创新思维》综合项目。构建商品资料提交、防乱码/超长校验、四态状态机锁定、AI 合规预审（驳回草稿）与规范有出处问答闭环，配齐 FDE 九阶段文档、企业报价包与自动化测试。</p>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://wforovz888.github.io/product-review-mvp/">在线演示</a>
+          <a class="btn alt" href="https://github.com/WforovZ888/product-review-mvp" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+          <a class="btn alt" href="https://wforovz888.github.io/product-review-mvp/blog.html">项目复盘</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="eyebrow">TECHNICAL BLOG</div>
+          <h2>CSDN 技术博客</h2>
+          <p>记录商审台从 v1.0 纯前端原型到 v2.0 接入 FastAPI 真实大模型、安全红线拦截、资料外拒答与修复同学互测 5 项缺陷的完整架构演进过程。</p>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://blog.csdn.net/WforovZ/article/details/172792295" target="_blank" rel="noopener noreferrer">阅读最新文章</a>
+          <a class="btn alt" href="https://blog.csdn.net/WforovZ" target="_blank" rel="noopener noreferrer">博客主页</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="eyebrow">COMPLIANCE PRACTICE</div>
+          <h2>开源软件许可合规测试</h2>
+          <p>使用 Licensee.js v12 对 Apache 软件基金会官方项目 Apache Cordova Common 的 34 个生产依赖执行多策略 SPDX 许可合规检测并输出合规分析报告。</p>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://github.com/WforovZ888/oss-license-scan" target="_blank" rel="noopener noreferrer">查看仓库</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <div class="eyebrow">OPEN SOURCE PROFILE</div>
+          <h2>GitHub 开源主页</h2>
+          <p>所有课程代码、自动化回归脚本、FDE 文档与 MIT 开源协议交付物均在 GitHub 公开托管与持续迭代。</p>
+        </div>
+        <div class="links">
+          <a class="btn" href="https://github.com/WforovZ888" target="_blank" rel="noopener noreferrer">访问 GitHub</a>
+        </div>
+      </article>
+    </section>
+
+    <footer>
+      <span>王嘉铭（f25011136）· 开源创新思维作品集</span>
+      <span><a href="https://github.com/WforovZ888">GitHub</a> · <a href="https://blog.csdn.net/WforovZ">CSDN</a></span>
+    </footer>
+  </main>
+</body>
+</html>
